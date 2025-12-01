@@ -1,0 +1,2 @@
+Ini adalah isi file data.txt
+Tugas Exception Handling dan File I/O
